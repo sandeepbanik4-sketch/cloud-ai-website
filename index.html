@@ -133,6 +133,40 @@
     }
     .feature h3 { color:#d9efff; font-size:19px; margin-bottom:10px; }
     .feature p { color:var(--muted); font-size:14px; }
+
+    .preview-grid {
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:20px;
+      margin-top:42px;
+      align-items:start;
+    }
+    .preview-card {
+      padding:10px;
+      border:1px solid var(--border);
+      border-radius:18px;
+      background:linear-gradient(145deg,#152943,#101d33);
+      box-shadow:0 14px 35px #0003;
+      transition:.25s;
+    }
+    .preview-card:hover {
+      transform:translateY(-5px);
+      border-color:#388fc8;
+    }
+    .preview-card img {
+      display:block;
+      width:100%;
+      height:auto;
+      border-radius:11px;
+    }
+    .preview-card p {
+      padding:12px 5px 3px;
+      color:var(--muted);
+      text-align:center;
+      font-size:13px;
+      font-weight:600;
+    }
+
     .engine {
       background:linear-gradient(120deg,#0b1c32,#0d2039);
       border-block:1px solid var(--border);
@@ -181,6 +215,9 @@
       .hero { padding:83px 17px 80px; }
       .hero-logo { width:88px; height:88px; }
       .hero p { font-size:16px; }
+      .preview-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+      .preview-card { padding:7px; border-radius:14px; }
+      .preview-card p { font-size:12px; }
       .features { grid-template-columns:1fr; gap:14px; margin-top:32px; }
       .feature { padding:24px; }
       section { padding:65px 0; }
@@ -269,6 +306,33 @@
             <div class="feature-icon" aria-hidden="true">↗</div>
             <h3>Always Evolving</h3>
             <p>Explore an actively developed platform with improvements to its experience and features.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="app-preview">
+      <div class="container center">
+        <p class="eyebrow">A closer look</p>
+        <h2 class="section-heading">See <span class="blue">Cloud AI</span> in Action</h2>
+        <p class="intro">Explore the Cloud AI experience through these app screenshots.</p>
+        <div class="preview-grid">
+          <article class="preview-card">
+            <img src="images/cloud-ai-preview-1.jpg" alt="Cloud AI app screenshot 1" loading="lazy">
+            <p>Cloud AI Preview</p>
+          </article>
+          <article class="preview-card">
+            <img src="images/cloud-ai-preview-2.jpg" alt="Cloud AI app screenshot 2" loading="lazy">
+            <p>Cloud AI Preview</p>
+          </article>
+          <article class="preview-card">
+            <img src="images/cloud-ai-preview-3.jpg" alt="Cloud AI app screenshot 3" loading="lazy">
+            <p>Cloud AI Preview</p>
+          </article>
+          <article class="preview-card">
+            <img src="images/cloud-ai-preview-4.jpg" alt="Cloud AI app screenshot 4" loading="lazy">
+            <p>Cloud AI Preview</p>
           </article>
         </div>
       </div>
